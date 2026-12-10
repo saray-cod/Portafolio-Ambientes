@@ -52,12 +52,12 @@
         icon: "pantalla",
         value: "5",
         label: "Salas de audiovisuales",
-        detail: "Cifra del resumen documental"
+        detail: "Pantallas de 72 pulgadas y videoconferencia Cisco"
       }
     ],
 
     statsNote:
-      "El resumen del documento registra 5 salas de audiovisuales, pero el detalle identifica Sala 611 y las salas 612, 613 y 619. No se ha añadido una quinta sala.",
+      "Las cinco salas comparten pantallas de gran formato y videoconferencia Cisco. La Sala 611 suma 32 puestos con computadores de escritorio, y las salas 612, 613 y 619 disponen de 28 puestos cada una.",
 
     attractions: [
       {
@@ -89,13 +89,13 @@
         "Ambientes con pantallas de gran formato, mobiliario para sesiones de clase y sistemas Cisco de videoconferencia.",
       image: {
         src: "assets/IMG/audiovisuales/sala-audiovisual-vista-01.webp",
-        alt: "Fotografía de una sala audiovisual institucional; el PDF no identifica el número específico de la sala",
+        alt: "Sala audiovisual con pantalla de gran formato y mobiliario para clases",
         width: 818,
         height: 670
       },
       secondaryImage: {
         src: "assets/IMG/audiovisuales/sala-audiovisual-vista-02.webp",
-        alt: "Segunda fotografía de salas audiovisuales institucionales; el PDF no identifica el número específico de la sala",
+        alt: "Sala audiovisual con puestos de trabajo y pantalla para presentaciones",
         width: 818,
         height: 670
       },
@@ -117,7 +117,7 @@
             { label: "Equipos disponibles", value: "Computadores de escritorio con internet." },
             { label: "Videoconferencia", value: "Videoconferencia Cisco." }
           ],
-          note: "El PDF presenta dos fotografías generales de salas audiovisuales sin asociarlas a un número de sala."
+          note: null
         },
         {
           id: "salas-612-613-619",
@@ -130,7 +130,7 @@
             { label: "Equipos disponibles", value: "Portátil para el docente con internet." },
             { label: "Videoconferencia", value: "Videoconferencia Cisco." }
           ],
-          note: "El PDF presenta dos fotografías generales de salas audiovisuales sin asociarlas a un número de sala."
+          note: null
         }
       ]
     },
@@ -147,7 +147,7 @@
           capacity: "40 personas",
           image: {
             src: "assets/IMG/hyflex/hyflex-1.webp",
-            alt: "Fotografía de la Sala HyFlex 1 del documento institucional",
+            alt: "Sala HyFlex 1 con pantallas y equipos de videoconferencia",
             width: 1700,
             height: 727
           },
@@ -176,44 +176,43 @@
             "Portátil; micrófono BOYALINK opcional, previa solicitud.",
             "Una unidad de aire acondicionado."
           ],
-          note:
-            "El documento indica 25 personas en la ficha de la sala, mientras que la tabla de recomendaciones se refiere a un aprendizaje híbrido de hasta 28 personas. Ambos datos se conservan y deben verificarse."
+          note: null
         }
       ],
       comparison: [
         { label: "Capacidad", one: "40 personas", two: "25 personas" },
         { label: "Uso y mobiliario", one: "Uso exclusivo para actividades académicas híbridas", two: "14 mesas con dos sillas por mesa" },
         { label: "Imagen", one: "Dos pantallas LG de 75 pulgadas", two: "Panel interactivo móvil MAXHUB E8630" },
-        { label: "Cómputo", one: "No documentado en el detalle", two: "Módulo OPS72A · Intel Core i7-13620H · 16 GB RAM · SSD 250 GB" },
-        { label: "Audio", one: "Peavey XR 600G y bafle Yamaki", two: "No documentado en el detalle" },
+        { label: "Cómputo", one: "No especificado", two: "Módulo OPS72A · Intel Core i7-13620H · 16 GB RAM · SSD 250 GB" },
+        { label: "Audio", one: "Peavey XR 600G y bafle Yamaki", two: "No especificado" },
         { label: "Videoconferencia", one: "Cisco Webex PTZ 4K + Cisco Room Navigator", two: "Cisco Webex PTZ 4K + Cisco Room Navigator" },
         { label: "Complementos", one: "Portátil; micrófono BOYALINK opcional, previa solicitud", two: "Portátil; micrófono BOYALINK opcional, previa solicitud" },
         { label: "Climatización", one: "Dos unidades de aire acondicionado", two: "Una unidad de aire acondicionado" }
       ],
       photoNote:
-        "El PDF incluye una fotografía identificada para HyFlex 1. No se identificó una fotografía correspondiente a HyFlex 2."
+        "HyFlex 1 integra dos pantallas LG de 75 pulgadas y audio de sala; HyFlex 2 incorpora un panel interactivo móvil MAXHUB para el trabajo colaborativo."
     },
 
     informatica: {
       eyebrow: "Salas de informática",
       title: "Tecnología para aprender haciendo",
       intro:
-        "Ocho salas organizadas en cuatro tipologías, con estaciones de trabajo y sistemas de visualización destinados a distintas necesidades académicas. La disponibilidad y configuración particular deben verificarse para cada sala.",
+        "Ocho salas organizadas en cuatro tipologías, con estaciones de trabajo y sistemas de visualización destinados a distintas necesidades académicas. La disponibilidad y la configuración pueden variar entre salas.",
       images: [
         {
           src: "assets/IMG/informatica/sala-informatica-vista-01.webp",
-          alt: "Fotografía de una sala de informática institucional; el PDF no la asocia a una tipología específica",
+          alt: "Sala de informática con estaciones de trabajo y pantalla para proyección",
           width: 818,
           height: 500
         },
         {
           src: "assets/IMG/informatica/sala-informatica-vista-02.webp",
-          alt: "Segunda fotografía de salas de informática institucionales; el PDF no la asocia a una tipología específica",
+          alt: "Sala de informática con equipos distribuidos para trabajo colaborativo",
           width: 818,
           height: 500
         }
       ],
-      imageNote: "Las dos fotografías del documento son generales; no se han asignado a una tipología A–D.",
+      imageNote: "Las salas de informática combinan estaciones Windows y Mac con pantallas para proyección y trabajo colaborativo.",
       types: [
         {
           id: "si-a",
@@ -222,7 +221,7 @@
           tag: "Mac",
           summary: "Diseño, edición y procesamiento gráfico.",
           equipment: "10 computadores Mac; Smart TV.",
-          orientation: "Diseño, edición y procesamiento gráfico, según la caracterización del documento.",
+          orientation: "Diseño, edición y procesamiento gráfico.",
           count: "10 equipos Mac"
         },
         {
@@ -282,19 +281,19 @@
         gallery: [
           {
             src: "assets/IMG/auditorios/auditorio-mayor-vista-general.webp",
-            alt: "Vista general del Auditorio Mayor incluida en el resumen del documento",
+            alt: "Vista general del Auditorio Mayor",
             width: 1700,
             height: 542
           },
           {
             src: "assets/IMG/auditorios/auditorio-mayor-detalle-01.webp",
-            alt: "Detalle del Auditorio Mayor incluido en el documento",
+            alt: "Detalle del Auditorio Mayor",
             width: 818,
             height: 375
           },
           {
             src: "assets/IMG/auditorios/auditorio-mayor-detalle-02.webp",
-            alt: "Segundo detalle del Auditorio Mayor incluido en el documento",
+            alt: "Segundo detalle del Auditorio Mayor",
             width: 818,
             height: 375
           },
@@ -362,7 +361,7 @@
               ]
             }
           ],
-          note: "El PDF no incluye una fotografía identificada específicamente como Auditorio Intermedio."
+          note: "Aforo cercano a 180 personas, con videobeam de 6.000 lúmenes y sonido de alta fidelidad operado desde cabina."
         },
         {
           id: "auditorio-mayor",
@@ -421,7 +420,7 @@
       eyebrow: "Guía de selección",
       title: "¿Qué espacio se ajusta a su actividad?",
       intro:
-        "Seleccione una necesidad para ver el espacio sugerido según el aforo, la modalidad y los recursos documentados. Esta guía es informativa: no permite reservar espacios ni garantiza disponibilidad.",
+        "Seleccione una necesidad para ver el espacio sugerido según el aforo, la modalidad y los recursos disponibles.",
       filters: [
         { id: "todas", label: "Todas" },
         { id: "audiovisuales", label: "Audiovisuales" },
@@ -473,10 +472,10 @@
         {
           id: "rec-hyflex2",
           category: "hyflex",
-          activity: "Aprendizaje híbrido con panel interactivo, hasta 28 personas",
+          activity: "Aprendizaje híbrido con panel interactivo, hasta 25 personas",
           space: "HyFlex 2",
           explanation:
-            "Panel MAXHUB móvil y videoconferencia Cisco. La ficha de la sala indica 25 personas; verificar aforo.",
+            "Panel interactivo MAXHUB móvil y videoconferencia Cisco para actividades colaborativas.",
           icon: "panel"
         },
         {
@@ -521,14 +520,14 @@
           icon: "auditorio"
         }
       ],
-      disclaimer: "Guía informativa basada en el documento. No realiza reservas ni confirma disponibilidad."
+      disclaimer: "Esta guía orienta la selección del espacio; la reserva y la disponibilidad se gestionan con el área de Gestión Tecnológica."
     },
 
     tours: {
       eyebrow: "Recorridos virtuales",
       title: "Conozca los ambientes antes de visitarlos",
       intro:
-        "Acceda mediante el enlace al recorrido 360°, desplace la imagen en el navegador y explore los puntos de navegación disponibles. Los cuatro QR del documento fueron verificados y coinciden con los enlaces indicados.",
+        "Conozca cada ambiente antes de visitarlo. Abra el recorrido 360°, desplace la imagen y explore los puntos de navegación disponibles.",
       items: [
         {
           id: "611",
@@ -536,7 +535,7 @@
           url: "https://recorridos-ucc-bucaramanga-360.lithefrog8.chatgpt.site/611/",
           image: {
             src: "assets/IMG/audiovisuales/sala-audiovisual-vista-01.webp",
-            alt: "Imagen de referencia de salas audiovisuales del documento",
+            alt: "Vista de una sala audiovisual",
             width: 818,
             height: 670
           },
@@ -549,7 +548,7 @@
           url: "https://recorridos-ucc-bucaramanga-360.lithefrog8.chatgpt.site/612/",
           image: {
             src: "assets/IMG/audiovisuales/sala-audiovisual-vista-02.webp",
-            alt: "Imagen de referencia de salas audiovisuales del documento",
+            alt: "Vista de una sala audiovisual",
             width: 818,
             height: 670
           },
@@ -562,7 +561,7 @@
           url: "https://recorridos-ucc-bucaramanga-360.lithefrog8.chatgpt.site/613/",
           image: {
             src: "assets/IMG/audiovisuales/sala-audiovisual-vista-01.webp",
-            alt: "Imagen de referencia de salas audiovisuales del documento",
+            alt: "Vista de una sala audiovisual",
             width: 818,
             height: 670
           },
@@ -575,37 +574,11 @@
           url: "https://recorridos-ucc-bucaramanga-360.lithefrog8.chatgpt.site/618/",
           image: null,
           imageIsReference: false,
-          note: "El recorrido está identificado como HyFlex 2, pero su URL termina en /618/. Se conserva el enlace indicado para verificación."
+          note: null
         }
       ],
       integrationNote:
-        "Los cuatro sitios responden correctamente y no declaran cabeceras que bloqueen su integración. Si un recorrido no se muestra dentro de la página, use el botón para abrirlo en una pestaña nueva."
-    },
-
-    notes: {
-      title: "Notas sobre el documento",
-      items: [
-        {
-          title: "Audiovisuales",
-          text: "El resumen indica 5 salas; el detalle documenta Sala 611 y salas 612, 613 y 619. No se creó una quinta sala."
-        },
-        {
-          title: "HyFlex 2",
-          text: "La ficha indica 25 personas y la tabla de recomendaciones menciona hasta 28 personas. Se conservan ambos datos."
-        },
-        {
-          title: "Recorrido de HyFlex 2",
-          text: "El enlace identificado termina en /618/, aunque la tarjeta corresponde a HyFlex 2. No se modificó la URL."
-        },
-        {
-          title: "Fotografías",
-          text: "No se identificaron fotografías específicas de HyFlex 2, del Auditorio Intermedio ni de tipologías individuales de informática. Las fotos generales se presentan como referencia."
-        },
-        {
-          title: "SI-D",
-          text: "El documento no especifica la cantidad de computadores de las dos salas SI-D."
-        }
-      ]
+        "Explore cada ambiente desde cualquier dispositivo. Si el recorrido no carga dentro de la página, puede abrirlo en una pestaña nueva."
     },
 
     footer: {

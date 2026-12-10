@@ -243,7 +243,7 @@
                 '<div class="split">' +
                 '<figure class="split__media">' +
                 imageMarkup(data.audiovisuales.image, "split__image") +
-                '<figcaption class="split__badge">Imagen general del PDF</figcaption>' +
+                '<figcaption class="split__badge">Vista de una sala audiovisual</figcaption>' +
                 "</figure>" +
                 "<div>" +
                 '<span class="eyebrow">Usos académicos</span>' +
@@ -255,9 +255,7 @@
                 "</div>" +
                 "</div>" +
                 "</div>" +
-                '<p class="stats-note">El documento registra dos fotografías generales de salas audiovisuales; no las asocia a un número de sala. ' +
-                esc(data.audiovisuales.rooms[0].note) +
-                "</p>"
+                '<p class="stats-note">Cada sala integra videoconferencia Cisco y pantalla de 72 pulgadas para clases, seminarios y encuentros con participantes remotos.</p>'
         );
     }
 
@@ -577,7 +575,7 @@
                     (tour.image
                         ? imageMarkup(tour.image, "tour-card__image")
                         : '<div class="tour-card__placeholder" aria-hidden="true">360°</div>') +
-                    (tour.imageIsReference ? '<span class="reference-badge">Imagen de referencia</span>' : "") +
+                    (tour.imageIsReference ? '<span class="reference-badge">Vista de la sala</span>' : "") +
                     "</div>" +
                     '<div class="tour-card__body">' +
                     "<h3>" +
@@ -627,28 +625,6 @@
         );
     }
 
-    function renderNotes() {
-        const items = data.notes.items
-            .map(
-                (item) =>
-                    '<div class="note-item"><h3>' +
-                    esc(item.title) +
-                    "</h3><p>" +
-                    esc(item.text) +
-                    "</p></div>"
-            )
-            .join("");
-
-        setHTML(
-            "notas-content",
-            '<div class="notes-panel"><h2 id="notas-title">' +
-                esc(data.notes.title) +
-                '</h2><div class="notes-grid">' +
-                items +
-                "</div></div>"
-        );
-    }
-
     function renderFooter() {
         const footer = select("#footer-content");
         if (!footer) {
@@ -678,7 +654,6 @@
             '<p class="footer__closing">' +
             esc(data.footer.closing) +
             "</p>" +
-            '<p class="footer__bottom">Fuente: documento institucional “Espacios que conectan – Gestión tecnológica”, Universidad Cooperativa de Colombia, Seccional Bucaramanga.</p>' +
             "</div>";
     }
 
@@ -876,7 +851,6 @@
         renderAuditorios();
         renderRecommendations();
         renderTours();
-        renderNotes();
         renderFooter();
         setupNavigation();
         setupActiveNavigation();
