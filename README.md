@@ -2,7 +2,7 @@
 
 Sitio web estático e interactivo que presenta la infraestructura tecnológica de la Universidad Cooperativa de Colombia, Seccional Bucaramanga, a partir del documento institucional `assets/DOCS/documento-original.pdf`.
 
-El proyecto usa únicamente HTML5, CSS3 y JavaScript vanilla. No requiere backend, bases de datos ni autenticación.
+El proyecto usa únicamente HTML5, CSS3 y JavaScript vanilla. 
 
 ## Ejecutar en local
 
